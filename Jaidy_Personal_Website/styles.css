@@ -1,0 +1,309 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    font-family: 'Poppins', sans-serif;
+    background-color: #ffffff;
+    color: #1b1b1b;
+  }
+  
+  .navbar {
+    background-color: #442d8b;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    padding: 0.8rem 0;
+  }
+
+  .navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .navbar li {
+    display: inline;
+  }
+  
+  .navbar a {
+    text-decoration: none;
+    color: white;
+    font-weight: 700;
+    transition: color 0.3s;
+  }
+  
+  .navbar a:hover {
+    color: #7a7fe1;
+  }
+  
+  .banner {
+    background-image: url('https://cdn.prod.website-files.com/623f96a0bd42a523121802be/66f44b8f3237d25778d82842_baltimore-inner-harbor-marina-1000x500.webp');
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    position: relative;
+  }
+  
+  .banner::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(11, 46, 96, 0.3);
+  }
+  
+  .banner-content {
+    position: relative;
+    z-index: 2;
+  }
+  
+  .banner h1 {
+    font-size: 3rem;
+    margin: 0;
+  }
+  
+  .banner p {
+    font-size: 1.2rem;
+    margin-top: 0.5rem;
+  }
+
+  .hello-heading {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    justify-content: flex-start; /* keeps it aligned left in your intro text */
+    font-size: 2rem;
+    color: #2E7D32;
+    margin-bottom: 1rem;
+  }
+  
+  .hello-flower{
+    width: 40px;
+    height: 40px;
+    vertical-align: middle;
+    animation: sway 2s ease-in-out infinite alternate;
+  }
+  .bubbles-left,
+  .bubbles-right {
+    position: absolute;
+    top: 10%;
+    width: 220px; 
+    opacity: 0.9; 
+    z-index: 0;    /* behind text, above background */
+    pointer-events: none;
+  }
+  
+  .bubbles-left {
+    left: -60px;
+    transform: rotate(10deg);
+  }
+  
+  .bubbles-right {        
+    right: 40px;
+    transform: rotate(-70deg);
+  }
+  
+
+.intro {
+    padding: 4rem 10%;
+    background-color: #f6fff7;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .intro-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+  
+  .intro-image img {
+    width: 280px;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  }
+  
+  .intro-text {
+    flex: 1;
+    min-width: 300px;
+    text-align: left;
+  }
+  
+  .intro-text h1 {
+    font-size: 2rem;
+    color: #2E7D32;
+    margin-bottom: 1rem;
+  }
+  
+  .intro-text p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+  }
+  
+  section {
+    padding: 3rem 10%;
+    text-align: center;
+    position: relative;  /* NOT absolute */
+    display: block;
+  }
+  
+  section h1 {
+    color: #ffffff;
+    font-size: 2rem;
+  }
+  
+  section p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+  }
+
+  #hobbies {
+    background-color: #f6fff7;
+    padding: 4rem 0;
+    text-align: center;
+  }
+  
+  #hobbies h1 {
+    font-size: 2rem;
+    color: #2E7D32;
+    margin-bottom: 2rem;
+  }
+  
+  /* Layout for hobby cards */
+  .hobbies-row {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 2rem;
+    flex-wrap: wrap; /* wraps nicely on smaller screens */
+    padding: 0 5%;
+  }
+  
+  /* Each individual hobby box */
+  .hobby-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 10rem;
+    padding: 2rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  
+  /* Icons inside hobby boxes */
+  .hobby-card img {
+    width: 9rem;
+    height: 9rem;
+    margin-bottom: 1rem;
+  }
+  
+  /* Hobby title and description */
+  .hobby-card h2 {
+    font-size: 1.3rem;
+    color: #388E3C;
+    margin-bottom: 0.25rem;
+  }
+  
+.hobby-card p {
+    font-size: 1rem;
+    color: #333;
+    line-height: 1.5;
+}
+  
+#experiences {
+  background-color: #C8E6C9;
+  padding: 4rem 0;
+  text-align: center;
+}
+
+#experiences h1 {
+  font-size: 2rem;
+  color: #2E7D32;
+  margin-bottom: 2rem;
+}
+
+.experiences-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  perspective: 1000px;
+}
+
+.experience-card {
+  width: 260px;
+  height: 320px;
+  perspective: 1000px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.experience-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.67s;
+  transform-style: preserve-3d;
+  transform-origin: center center;
+}
+
+.experience-card:hover .experience-inner {
+  transform: rotateY(180deg);
+}
+
+.experience-front,
+.experience-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  backface-visibility: hidden;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  top: 0;
+  left: 0; /* important: ensures alignment */
+}
+
+.experience-front img {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 1rem;
+}
+
+.experience-front h2 {
+  font-size: 1.3rem;
+  color: #388E3C;
+}
+
+.experience-back {
+  transform: rotateY(180deg);
+  background-color: #ffffff;
+  color: #333;
+  padding: 1.5rem;
+  font-size: 1rem;
+  line-height: 1.5;
+}
